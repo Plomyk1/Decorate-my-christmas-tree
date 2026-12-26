@@ -7,4 +7,4 @@ A website where everyone can leave a gift (message) and read gifts left by other
 You can leave a gift by pressing the button on the bottom of the page, selecting the image you want your gift to use and filling out your message!
 You can also read the gifts of others by pressing on them
 
-The site is deployed to github pages, you can view it here
+The site is deployed to github pages, [you can view it here](https://plomyk1.github.io/Decorate-my-christmas-tree/)
