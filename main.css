@@ -6,7 +6,7 @@ body {
     background: #f9f2f1;
     color:#110907;
     font-family: "Hunnin", sans-serif;
-    font-size: min(18px);
+    font-size: 18px;
     padding: 16px;
     min-height: 100vh;
     text-align: center;
@@ -51,4 +51,62 @@ button {
  
 #tree.placing .gift {
     pointer-events: none;
+}
+
+#picker {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    
+    
+    
+}
+
+#picker input {
+    position: absolute;
+    opacity: 0;
+}
+
+#picker img {
+    padding: 4px;
+    cursor: pointer;
+    max-height: 88px;
+    box-sizing: content-box;
+    border: rgba(217, 0, 0, 0) 3px solid;
+    
+}
+
+#picker input:checked + img {
+    border: goldenrod 3px solid;
+    border-radius: 8px;
+    background: #ffc40052;
+    
+}
+
+form {
+    text-align: left;
+}
+
+textarea {
+    border: goldenrod 3px solid;
+    border-radius: 8px;
+    min-width: 10vw;
+}
+
+input {
+    border: goldenrod 3px solid;
+    border-radius: 6px;
+}
+
+#writeBox {
+    border: goldenrod 3px solid;
+    border-radius: 16px;
+}
+
+label {
+    text-align: left;
+}
+
+.note {
+    font-size: 12px;
 }
